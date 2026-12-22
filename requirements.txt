@@ -11,7 +11,7 @@ ruff==0.1.9
 pre-commit==3.6.0
 jupyter==1.0.0
 datasets==2.16.0
-streamlit==1.29.0
+streamlit==1.54.0
 watchdog==3.0.0
 sentence-transformers==2.2.2
 fastapi==0.108.0
